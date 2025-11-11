@@ -40,12 +40,12 @@ CREATE TABLE book (
   price DECIMAL(10,2) NOT NULL,
   amount INT NOT NULL
 );
-🚀 启动方法
+##🚀 启动方法
 
 1.在 MySQL 中创建数据库 bookdb 并导入表结构
 
 2.修改 dbconfig.properties 中的数据库连接配置：
-
+```
 jdbc.driver=com.mysql.cj.jdbc.Driver
 jdbc.url=jdbc:mysql://localhost:3306/bookdb
 jdbc.username=root
@@ -58,7 +58,7 @@ jdbc.password=123456
 
 http://localhost:8080/BookManager/login.jsp
 
-📁 项目结构
+##📁 项目结构
 BookManager/
 ├── src/
 │   ├── com/book/dao/
@@ -72,7 +72,7 @@ BookManager/
 │   └── WEB-INF/web.xml
 └── dbconfig.properties
 
-👨‍💻 作者
+##👨‍💻 作者
 
 张远宁 · 信息与计算科学专业
 
