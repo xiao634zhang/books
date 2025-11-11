@@ -40,7 +40,7 @@ CREATE TABLE book (
   price DECIMAL(10,2) NOT NULL,
   amount INT NOT NULL
 );
-
+---
 
 ##🚀 启动方法
 
