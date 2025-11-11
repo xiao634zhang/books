@@ -40,6 +40,8 @@ CREATE TABLE book (
   price DECIMAL(10,2) NOT NULL,
   amount INT NOT NULL
 );
+
+
 ##🚀 启动方法
 
 1.在 MySQL 中创建数据库 bookdb 并导入表结构
